@@ -1,0 +1,25 @@
+title: Ramulator+DRAM Bender Tutorial @ ASP-DAC 2027
+description: Cutting-Edge Infrastructures for Real and Future Memory System Evaluation @ ASP-DAC 2027
+baseurl: ""
+url: "https://nisabostanci.github.io/rndb-aspdac27"
+
+# Theme settings
+# remote_theme: pages-themes/primer@v0.6.0
+theme: minima
+plugins:
+  - jekyll-remote-theme
+
+# Site settings
+show_downloads: false
+google_analytics:
+
+# Tutorial details
+workshop:
+  title: "Ramulator+DRAM Bender Tutorial"
+  full_title: "Cutting-Edge Infrastructures for Real and Future Memory System Evaluation"
+  date: "January 25th, 2027, 09:30-12:30 JST"
+  location: "Tokyo, Japan"
+  venue: "Hitotsubashi Hall, National Center of Sciences Building (Conference Room 2)"
+  conference: "ASP-DAC 2027"
+  conference_full: "32nd Asia and South Pacific Design Automation Conference"
+  livestream: "TBD"
